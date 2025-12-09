@@ -1,0 +1,24 @@
+[submodule "algorithms"]
+	path = algorithms
+	url = https://github.com/Benaah/quantum-algorithms
+[submodule "cryptography"]
+	path = cryptography
+	url = https://github.com/Benaah/quantum-cryptography
+[submodule "simulation"]
+	path = simulation
+	url = https://github.com/Benaah/quantum-simulation
+[submodule "hardware"]
+	path = hardware
+	url = https://github.com/Benaah/quantum-hardware
+[submodule "machine-learning"]
+	path = machine-learning
+	url = https://github.com/Benaah/quantum-machine-learning
+[submodule "games-optimization"]
+	path = games-optimization
+	url = https://github.com/Benaah/quantum-games-optimization
+[submodule "error-handling"]
+	path = error-handling
+	url = https://github.com/Benaah/quantum-error-handling
+[submodule "demonstrations"]
+	path = demonstrations
+	url = https://github.com/Benaah/quantum-demonstrations
